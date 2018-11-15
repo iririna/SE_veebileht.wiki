@@ -7,6 +7,6 @@ Veebilehe eesmärk on tutvustada kolm parimat reisisihtkohta meie isiklikust kog
 Algne tööjaotus on selline: iga tiimiliige teeb lehe oma lemmikkohast.
 Hiljem ühendame neid lehti.
 
-Tekkinud raskused:
+Tekkinud raskused: teema valimine
 
 Mida õppisime:
