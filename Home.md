@@ -7,6 +7,6 @@ Veebilehe eesmärk on tutvustada kolme parimat reisisihtkohta meie isiklikust ko
 Algne tööjaotus on selline: iga tiimiliige teeb lehe oma lemmikkohast.
 Hiljem ühendame neid lehti.
 
-Tekkinud raskused: teema valimine, aja leidmine matemaatika kõrvalt
+Tekkinud raskused: teema valimine, aja leidmine matemaatika kõrvalt, läbi GIT'i failide üles- ja allalaadimine
 
-Mida õppisime:
+Mida õppisime: 
