@@ -9,4 +9,4 @@ Hiljem ühendame neid lehti.
 
 Tekkinud raskused: teema valimine, aja leidmine matemaatika kõrvalt, läbi GIT'i failide üles- ja allalaadimine
 
-Mida õppisime: 
+Mida õppisime: slaidi tegemist
